@@ -1,0 +1,1284 @@
+{
+  "extensions": {
+    "kt": {
+      "icon": "🟣",
+      "risk": "m",
+      "label": "🟣 KT"
+    },
+    "kts": {
+      "icon": "🔧",
+      "risk": "h",
+      "label": "🔧 KTS"
+    },
+    "gradle": {
+      "icon": "🔧",
+      "risk": "h",
+      "label": "🔧 GRADLE"
+    },
+    "xml": {
+      "icon": "🔧",
+      "risk": "h",
+      "label": "🔧 XML"
+    },
+    "toml": {
+      "icon": "📋",
+      "risk": "m",
+      "label": "📋 TOML"
+    },
+    "properties": {
+      "icon": "⚙️",
+      "risk": "h",
+      "label": "⚙️ PROPS"
+    },
+    "json": {
+      "icon": "🌐",
+      "risk": "m",
+      "label": "🌐 JSON"
+    },
+    "md": {
+      "icon": "📜",
+      "risk": "l",
+      "label": "📜 MD"
+    },
+    "sql": {
+      "icon": "🗄️",
+      "risk": "c",
+      "label": "🗄️ SQL"
+    },
+    "ps1": {
+      "icon": "🏗️",
+      "risk": "h",
+      "label": "🏗️ PS1"
+    },
+    "bat": {
+      "icon": "🏗️",
+      "risk": "h",
+      "label": "🏗️ BAT"
+    },
+    "cmd": {
+      "icon": "🏗️",
+      "risk": "h",
+      "label": "🏗️ CMD"
+    },
+    "js": {
+      "icon": "📜",
+      "risk": "m",
+      "label": "📜 JS"
+    },
+    "html": {
+      "icon": "🌐",
+      "risk": "m",
+      "label": "🌐 HTML"
+    },
+    "css": {
+      "icon": "🎨",
+      "risk": "l",
+      "label": "🎨 CSS"
+    },
+    "java": {
+      "icon": "☕",
+      "risk": "m",
+      "label": "☕ JAVA"
+    },
+    "gitignore": {
+      "icon": "🚫",
+      "risk": "l",
+      "label": "🚫 GITIGNORE"
+    },
+    "apk": {
+      "icon": "📱",
+      "risk": "h",
+      "label": "📱 APK"
+    },
+    "exe": {
+      "icon": "⚙️",
+      "risk": "h",
+      "label": "⚙️ EXE"
+    },
+    "env": {
+      "icon": "🔑",
+      "risk": "c",
+      "label": "🔑 ENV"
+    },
+    "py": {
+      "icon": "🐍",
+      "risk": "m",
+      "label": "🐍 PY"
+    },
+    "yaml": {
+      "icon": "📋",
+      "risk": "m",
+      "label": "📋 YAML"
+    },
+    "yml": {
+      "icon": "📋",
+      "risk": "m",
+      "label": "📋 YML"
+    },
+    "sh": {
+      "icon": "🏗️",
+      "risk": "h",
+      "label": "🏗️ SH"
+    },
+    "svg": {
+      "icon": "🎨",
+      "risk": "l",
+      "label": "🎨 SVG"
+    },
+    "txt": {
+      "icon": "📄",
+      "risk": "l",
+      "label": "📄 TXT"
+    },
+    "log": {
+      "icon": "📄",
+      "risk": "l",
+      "label": "📄 LOG"
+    },
+    "csv": {
+      "icon": "📊",
+      "risk": "m",
+      "label": "📊 CSV"
+    },
+    "ini": {
+      "icon": "⚙️",
+      "risk": "m",
+      "label": "⚙️ INI"
+    },
+    "cfg": {
+      "icon": "⚙️",
+      "risk": "m",
+      "label": "⚙️ CFG"
+    },
+    "lock": {
+      "icon": "🔒",
+      "risk": "l",
+      "label": "🔒 LOCK"
+    },
+    "rs": {
+      "icon": "🦀",
+      "risk": "m",
+      "label": "🦀 RS"
+    },
+    "go": {
+      "icon": "🐹",
+      "risk": "m",
+      "label": "🐹 GO"
+    },
+    "rb": {
+      "icon": "💎",
+      "risk": "m",
+      "label": "💎 RB"
+    },
+    "php": {
+      "icon": "🐘",
+      "risk": "m",
+      "label": "🐘 PHP"
+    },
+    "c": {
+      "icon": "⚙️",
+      "risk": "m",
+      "label": "⚙️ C"
+    },
+    "cpp": {
+      "icon": "⚙️",
+      "risk": "m",
+      "label": "⚙️ C++"
+    },
+    "h": {
+      "icon": "⚙️",
+      "risk": "l",
+      "label": "ℹ H"
+    },
+    "swift": {
+      "icon": "🍎",
+      "risk": "m",
+      "label": "🍎 SWIFT"
+    },
+    "ts": {
+      "icon": "📘",
+      "risk": "m",
+      "label": "📘 TS"
+    },
+    "tsx": {
+      "icon": "📘",
+      "risk": "m",
+      "label": "📘 TSX"
+    },
+    "jsx": {
+      "icon": "📙",
+      "risk": "m",
+      "label": "📙 JSX"
+    },
+    "vue": {
+      "icon": "🟢",
+      "risk": "m",
+      "label": "🟢 VUE"
+    },
+    "svelte": {
+      "icon": "🔥",
+      "risk": "m",
+      "label": "🔥 SVELTE"
+    },
+    "dart": {
+      "icon": "🎯",
+      "risk": "m",
+      "label": "🎯 DART"
+    },
+    "lua": {
+      "icon": "🌙",
+      "risk": "m",
+      "label": "🌙 LUA"
+    },
+    "r": {
+      "icon": "📈",
+      "risk": "m",
+      "label": "📈 R"
+    },
+    "scala": {
+      "icon": "🔴",
+      "risk": "m",
+      "label": "🔴 SCALA"
+    },
+    "groovy": {
+      "icon": "🎸",
+      "risk": "m",
+      "label": "🎸 GROOVY"
+    },
+    "dockerfile": {
+      "icon": "🐳",
+      "risk": "h",
+      "label": "🐳 DOCKERFILE"
+    },
+    "makefile": {
+      "icon": "🏗️",
+      "risk": "m",
+      "label": "🏗️ MAKE"
+    },
+    "cmake": {
+      "icon": "🏗️",
+      "risk": "m",
+      "label": "🏗️ CMAKE"
+    },
+    "pro": {
+      "icon": "⚙️",
+      "risk": "m",
+      "label": "⚠ MEDIUM"
+    },
+    "pem": {
+      "icon": "🛑",
+      "risk": "c",
+      "label": "🛑 PEM"
+    },
+    "key": {
+      "icon": "📛",
+      "risk": "c",
+      "label": "📛 KEY"
+    },
+    "p12": {
+      "icon": "🛑",
+      "risk": "c",
+      "label": "🛑 P12"
+    },
+    "jks": {
+      "icon": "🔐",
+      "risk": "c",
+      "label": "🔥🔥 CRITICAL"
+    },
+    "keystore": {
+      "icon": "🔐",
+      "risk": "c",
+      "label": "🔥🔥 CRITICAL"
+    },
+    "cjs": {
+      "icon": "📜",
+      "risk": "m",
+      "label": "📜 CJS"
+    },
+    "mjs": {
+      "icon": "📜",
+      "risk": "m",
+      "label": "📜 MJS"
+    },
+    "cts": {
+      "icon": "📘",
+      "risk": "m",
+      "label": "📘 CTS"
+    },
+    "mts": {
+      "icon": "📘",
+      "risk": "m",
+      "label": "📘 MTS"
+    },
+    "scss": {
+      "icon": "🎨",
+      "risk": "l",
+      "label": "🎨 SCSS"
+    },
+    "sass": {
+      "icon": "🎨",
+      "risk": "l",
+      "label": "🎨 SASS"
+    },
+    "less": {
+      "icon": "🎨",
+      "risk": "l",
+      "label": "🎨 LESS"
+    },
+    "styl": {
+      "icon": "🎨",
+      "risk": "l",
+      "label": "🎨 STYL"
+    },
+    "webmanifest": {
+      "icon": "🌐",
+      "risk": "l",
+      "label": "ℹ LOW"
+    },
+    "plist": {
+      "icon": "⚙️",
+      "risk": "m",
+      "label": "⚠ MEDIUM"
+    },
+    "graphql": {
+      "icon": "🔷",
+      "risk": "m",
+      "label": "🔷 GRAPHQL"
+    },
+    "gql": {
+      "icon": "🔷",
+      "risk": "m",
+      "label": "🔷 GQL"
+    },
+    "prisma": {
+      "icon": "🔷",
+      "risk": "m",
+      "label": "⚠ MEDIUM"
+    },
+    "tf": {
+      "icon": "🏗️",
+      "risk": "h",
+      "label": "🏗️ TF"
+    },
+    "tfvars": {
+      "icon": "🏗️",
+      "risk": "h",
+      "label": "🏗️ TFVARS"
+    },
+    "hcl": {
+      "icon": "🏗️",
+      "risk": "h",
+      "label": "🏗️ HCL"
+    },
+    "rst": {
+      "icon": "📜",
+      "risk": "l",
+      "label": "📜 RST"
+    },
+    "adoc": {
+      "icon": "📜",
+      "risk": "l",
+      "label": "📜 ADOC"
+    },
+    "tex": {
+      "icon": "📜",
+      "risk": "l",
+      "label": "📜 TEX"
+    },
+    "wasm": {
+      "icon": "⚙️",
+      "risk": "h",
+      "label": "⚙️ WASM"
+    },
+    "wat": {
+      "icon": "⚙️",
+      "risk": "m",
+      "label": "⚙️ WAT"
+    },
+    "dll": {
+      "icon": "🔩",
+      "risk": "h",
+      "label": "🔩 DLL"
+    },
+    "so": {
+      "icon": "🔩",
+      "risk": "h",
+      "label": "🔩 SO"
+    },
+    "dylib": {
+      "icon": "🔩",
+      "risk": "h",
+      "label": "🔩 DYLIB"
+    },
+    "png": {
+      "icon": "🖼️",
+      "risk": "l",
+      "label": "🖼️ PNG"
+    },
+    "jpg": {
+      "icon": "🖼️",
+      "risk": "l",
+      "label": "🖼️ JPG"
+    },
+    "jpeg": {
+      "icon": "🖼️",
+      "risk": "l",
+      "label": "🖼️ JPEG"
+    },
+    "gif": {
+      "icon": "🖼️",
+      "risk": "l",
+      "label": "🖼️ GIF"
+    },
+    "webp": {
+      "icon": "🖼️",
+      "risk": "l",
+      "label": "🖼️ WEBP"
+    },
+    "bmp": {
+      "icon": "🖼️",
+      "risk": "l",
+      "label": "🖼️ BMP"
+    },
+    "ico": {
+      "icon": "🖼️",
+      "risk": "l",
+      "label": "🖼️ ICO"
+    },
+    "tif": {
+      "icon": "🖼️",
+      "risk": "l",
+      "label": "🖼️ TIF"
+    },
+    "tiff": {
+      "icon": "🖼️",
+      "risk": "l",
+      "label": "🖼️ TIFF"
+    },
+    "avif": {
+      "icon": "🖼️",
+      "risk": "l",
+      "label": "🖼️ AVIF"
+    },
+    "heic": {
+      "icon": "🖼️",
+      "risk": "l",
+      "label": "🖼️ HEIC"
+    },
+    "psd": {
+      "icon": "🎨",
+      "risk": "l",
+      "label": "🎨 PSD"
+    },
+    "ai": {
+      "icon": "🎨",
+      "risk": "l",
+      "label": "🎨 AI"
+    },
+    "eps": {
+      "icon": "🎨",
+      "risk": "l",
+      "label": "🎨 EPS"
+    },
+    "pdf": {
+      "icon": "📕",
+      "risk": "l",
+      "label": "📕 PDF"
+    },
+    "mp3": {
+      "icon": "🎵",
+      "risk": "l",
+      "label": "🎵 MP3"
+    },
+    "wav": {
+      "icon": "🎵",
+      "risk": "l",
+      "label": "🎵 WAV"
+    },
+    "ogg": {
+      "icon": "🎵",
+      "risk": "l",
+      "label": "🎵 OGG"
+    },
+    "mp4": {
+      "icon": "🎬",
+      "risk": "l",
+      "label": "🎬 MP4"
+    },
+    "webm": {
+      "icon": "🎬",
+      "risk": "l",
+      "label": "🎬 WEBM"
+    },
+    "mov": {
+      "icon": "🎬",
+      "risk": "l",
+      "label": "🎬 MOV"
+    },
+    "avi": {
+      "icon": "🎬",
+      "risk": "l",
+      "label": "🎬 AVI"
+    },
+    "zip": {
+      "icon": "📦",
+      "risk": "l",
+      "label": "📦 ZIP"
+    },
+    "rar": {
+      "icon": "📦",
+      "risk": "l",
+      "label": "📦 RAR"
+    },
+    "7z": {
+      "icon": "📦",
+      "risk": "l",
+      "label": "📦 7Z"
+    },
+    "tar": {
+      "icon": "📦",
+      "risk": "l",
+      "label": "📦 TAR"
+    },
+    "gz": {
+      "icon": "📦",
+      "risk": "l",
+      "label": "📦 GZ"
+    },
+    "ttf": {
+      "icon": "🔤",
+      "risk": "l",
+      "label": "🔤 TTF"
+    },
+    "otf": {
+      "icon": "🔤",
+      "risk": "l",
+      "label": "🔤 OTF"
+    },
+    "woff": {
+      "icon": "🔤",
+      "risk": "l",
+      "label": "🔤 WOFF"
+    },
+    "woff2": {
+      "icon": "🔤",
+      "risk": "l",
+      "label": "🔤 WOFF2"
+    },
+    "doc": {
+      "icon": "📘",
+      "risk": "l",
+      "label": "📘 DOC"
+    },
+    "docx": {
+      "icon": "📘",
+      "risk": "l",
+      "label": "📘 DOCX"
+    },
+    "xls": {
+      "icon": "📗",
+      "risk": "l",
+      "label": "📗 XLS"
+    },
+    "xlsx": {
+      "icon": "📗",
+      "risk": "l",
+      "label": "📗 XLSX"
+    },
+    "ppt": {
+      "icon": "📙",
+      "risk": "l",
+      "label": "📙 PPT"
+    },
+    "pptx": {
+      "icon": "📙",
+      "risk": "l",
+      "label": "📙 PPTX"
+    },
+    "flac": {
+      "icon": "🎵",
+      "risk": "l",
+      "label": "🎵 FLAC"
+    },
+    "m4a": {
+      "icon": "🎵",
+      "risk": "l",
+      "label": "🎵 M4A"
+    },
+    "aac": {
+      "icon": "🎵",
+      "risk": "l",
+      "label": "🎵 AAC"
+    },
+    "mkv": {
+      "icon": "🎬",
+      "risk": "l",
+      "label": "🎬 MKV"
+    },
+    "flv": {
+      "icon": "🎬",
+      "risk": "l",
+      "label": "🎬 FLV"
+    },
+    "bz2": {
+      "icon": "📦",
+      "risk": "l",
+      "label": "📦 BZ2"
+    },
+    "xz": {
+      "icon": "📦",
+      "risk": "l",
+      "label": "📦 XZ"
+    },
+    "msi": {
+      "icon": "⚙️",
+      "risk": "h",
+      "label": "⚙️ MSI"
+    },
+    "com": {
+      "icon": "⚙️",
+      "risk": "h",
+      "label": "⚙️ COM"
+    },
+    "app": {
+      "icon": "⚙️",
+      "risk": "h",
+      "label": "⚙️ APP"
+    },
+    "deb": {
+      "icon": "⚙️",
+      "risk": "h",
+      "label": "⚙️ DEB"
+    },
+    "rpm": {
+      "icon": "⚙️",
+      "risk": "h",
+      "label": "⚙️ RPM"
+    },
+    "ipa": {
+      "icon": "📱",
+      "risk": "h",
+      "label": "📱 IPA"
+    },
+    "lib": {
+      "icon": "🔩",
+      "risk": "h",
+      "label": "🔩 LIB"
+    },
+    "a": {
+      "icon": "🔩",
+      "risk": "h",
+      "label": "🔩 A"
+    },
+    "o": {
+      "icon": "🔩",
+      "risk": "h",
+      "label": "🔩 O"
+    },
+    "obj": {
+      "icon": "🔩",
+      "risk": "h",
+      "label": "🔩 OBJ"
+    },
+    "data": {
+      "icon": "🗃️",
+      "risk": "m",
+      "label": "🗃️ DATA"
+    },
+    "dat": {
+      "icon": "🗃️",
+      "risk": "m",
+      "label": "🗃️ DAT"
+    },
+    "bin": {
+      "icon": "🗃️",
+      "risk": "m",
+      "label": "🗃️ BIN"
+    },
+    "db": {
+      "icon": "🗃️",
+      "risk": "m",
+      "label": "🗃️ DB"
+    },
+    "sqlite": {
+      "icon": "🗃️",
+      "risk": "m",
+      "label": "🗃️ SQLITE"
+    },
+    "sqlite3": {
+      "icon": "🗃️",
+      "risk": "m",
+      "label": "🗃️ SQLITE3"
+    },
+    "mdb": {
+      "icon": "🗃️",
+      "risk": "m",
+      "label": "🗃️ MDB"
+    },
+    "iso": {
+      "icon": "💾",
+      "risk": "m",
+      "label": "💾 ISO"
+    },
+    "img": {
+      "icon": "💾",
+      "risk": "m",
+      "label": "💾 IMG"
+    },
+    "dmg": {
+      "icon": "💾",
+      "risk": "m",
+      "label": "💾 DMG"
+    },
+    "vmdk": {
+      "icon": "💾",
+      "risk": "m",
+      "label": "💾 VMDK"
+    },
+    "vhd": {
+      "icon": "💾",
+      "risk": "m",
+      "label": "💾 VHD"
+    },
+    "vhdx": {
+      "icon": "💾",
+      "risk": "m",
+      "label": "💾 VHDX"
+    },
+    "tsv": {
+      "icon": "📊",
+      "risk": "m",
+      "label": "📊 TSV"
+    },
+    "parquet": {
+      "icon": "📊",
+      "risk": "m",
+      "label": "📊 PARQUET"
+    },
+    "avro": {
+      "icon": "📊",
+      "risk": "m",
+      "label": "📊 AVRO"
+    },
+    "orc": {
+      "icon": "📊",
+      "risk": "m",
+      "label": "📊 ORC"
+    },
+    "pkl": {
+      "icon": "📊",
+      "risk": "m",
+      "label": "📊 PICKLE"
+    },
+    "npy": {
+      "icon": "📊",
+      "risk": "m",
+      "label": "📊 NUMPY"
+    },
+    "npz": {
+      "icon": "📊",
+      "risk": "m",
+      "label": "📊 NUMPY"
+    },
+    "h5": {
+      "icon": "📊",
+      "risk": "m",
+      "label": "📊 HDF5"
+    },
+    "hdf5": {
+      "icon": "📊",
+      "risk": "m",
+      "label": "📊 HDF5"
+    },
+    "mat": {
+      "icon": "📊",
+      "risk": "m",
+      "label": "📊 MATLAB"
+    },
+    "tflite": {
+      "icon": "🧠",
+      "risk": "m",
+      "label": "🧠 TFLITE"
+    },
+    "onnx": {
+      "icon": "🧠",
+      "risk": "m",
+      "label": "🧠 ONNX"
+    },
+    "pt": {
+      "icon": "🧠",
+      "risk": "m",
+      "label": "🧠 PT"
+    },
+    "pth": {
+      "icon": "🧠",
+      "risk": "m",
+      "label": "🧠 PTH"
+    },
+    "pb": {
+      "icon": "🧠",
+      "risk": "m",
+      "label": "🧠 PB"
+    },
+    "safetensors": {
+      "icon": "🧠",
+      "risk": "m",
+      "label": "🧠 SAFETENSORS"
+    },
+    "gguf": {
+      "icon": "🧠",
+      "risk": "m",
+      "label": "🧠 GGUF"
+    },
+    "cs": {
+      "icon": "📘",
+      "risk": "m",
+      "label": "📘 C#"
+    },
+    "csproj": {
+      "icon": "📘",
+      "risk": "m",
+      "label": "📘 CSPROJ"
+    },
+    "sln": {
+      "icon": "📘",
+      "risk": "m",
+      "label": "📘 SLN"
+    },
+    "slnx": {
+      "icon": "📘",
+      "risk": "m",
+      "label": "📘 SLNX"
+    },
+    "props": {
+      "icon": "📘",
+      "risk": "m",
+      "label": "📘 PROPS"
+    },
+    "targets": {
+      "icon": "📘",
+      "risk": "m",
+      "label": "📘 TARGETS"
+    },
+    "fs": {
+      "icon": "📘",
+      "risk": "m",
+      "label": "📘 F#"
+    },
+    "fsproj": {
+      "icon": "📘",
+      "risk": "m",
+      "label": "📘 FSPROJ"
+    },
+    "vb": {
+      "icon": "📘",
+      "risk": "m",
+      "label": "📘 VB"
+    },
+    "vbproj": {
+      "icon": "📘",
+      "risk": "m",
+      "label": "📘 VBPROJ"
+    },
+    "xaml": {
+      "icon": "📘",
+      "risk": "m",
+      "label": "📘 XAML"
+    },
+    "resx": {
+      "icon": "📘",
+      "risk": "m",
+      "label": "📘 RESX"
+    },
+    "il": {
+      "icon": "📘",
+      "risk": "m",
+      "label": "📘 IL"
+    },
+    "asm": {
+      "icon": "📘",
+      "risk": "m",
+      "label": "📘 ASM"
+    },
+    "psd1": {
+      "icon": "📘",
+      "risk": "m",
+      "label": "📘 PSD1"
+    },
+    "psm1": {
+      "icon": "📘",
+      "risk": "m",
+      "label": "📘 PSM1"
+    },
+    "residual.txt": {
+      "icon": "📄",
+      "risk": "l",
+      "label": "📄 RESIDUAL"
+    },
+    "fsx": {
+      "icon": "📘",
+      "risk": "m",
+      "label": "📘 FSX"
+    },
+    "s": {
+      "icon": "📘",
+      "risk": "m",
+      "label": "📘 S"
+    },
+    "cc": {
+      "icon": "⚙️",
+      "risk": "m",
+      "label": "⚙️ CC"
+    },
+    "cxx": {
+      "icon": "⚙️",
+      "risk": "m",
+      "label": "⚙️ CXX"
+    },
+    "hpp": {
+      "icon": "⚙️",
+      "risk": "l",
+      "label": "ℹ HPP"
+    },
+    "hh": {
+      "icon": "⚙️",
+      "risk": "l",
+      "label": "ℹ HH"
+    },
+    "pyi": {
+      "icon": "🐍",
+      "risk": "m",
+      "label": "🐍 PYI"
+    },
+    "pl": {
+      "icon": "🐪",
+      "risk": "m",
+      "label": "🐪 PL"
+    },
+    "pm": {
+      "icon": "🐪",
+      "risk": "m",
+      "label": "🐪 PM"
+    },
+    "clj": {
+      "icon": "🌿",
+      "risk": "m",
+      "label": "🌿 CLJ"
+    },
+    "astro": {
+      "icon": "🚀",
+      "risk": "m",
+      "label": "🚀 ASTRO"
+    },
+    "htm": {
+      "icon": "🌐",
+      "risk": "m",
+      "label": "🌐 HTM"
+    },
+    "jl": {
+      "icon": "🔬",
+      "risk": "m",
+      "label": "🔬 JL"
+    },
+    "hs": {
+      "icon": "🎓",
+      "risk": "m",
+      "label": "🎓 HS"
+    },
+    "ex": {
+      "icon": "💧",
+      "risk": "m",
+      "label": "💧 EX"
+    },
+    "exs": {
+      "icon": "💧",
+      "risk": "m",
+      "label": "💧 EXS"
+    },
+    "erl": {
+      "icon": "📡",
+      "risk": "m",
+      "label": "📡 ERL"
+    },
+    "bash": {
+      "icon": "🏗️",
+      "risk": "h",
+      "label": "🏗️ BASH"
+    },
+    "zsh": {
+      "icon": "🏗️",
+      "risk": "h",
+      "label": "🏗️ ZSH"
+    },
+    "fish": {
+      "icon": "🏗️",
+      "risk": "h",
+      "label": "🏗️ FISH"
+    },
+    "proto": {
+      "icon": "🔷",
+      "risk": "m",
+      "label": "🔷 PROTO"
+    },
+    "jsonc": {
+      "icon": "🌐",
+      "risk": "m",
+      "label": "🌐 JSONC"
+    },
+    "json5": {
+      "icon": "🌐",
+      "risk": "m",
+      "label": "🌐 JSON5"
+    },
+    "conf": {
+      "icon": "⚙️",
+      "risk": "m",
+      "label": "⚙️ CONF"
+    },
+    "markdown": {
+      "icon": "📜",
+      "risk": "l",
+      "label": "📜 MARKDOWN"
+    },
+    "mdx": {
+      "icon": "📜",
+      "risk": "l",
+      "label": "📜 MDX"
+    },
+    "sum": {
+      "icon": "🔒",
+      "risk": "l",
+      "label": "🔒 SUM"
+    },
+    "gitattributes": {
+      "icon": "🚫",
+      "risk": "l",
+      "label": "🚫 GITATTR"
+    },
+    "gitmodules": {
+      "icon": "🚫",
+      "risk": "l",
+      "label": "🚫 GITMODULES"
+    },
+    "editorconfig": {
+      "icon": "⚙️",
+      "risk": "l",
+      "label": "⚙️ EDITORCONFIG"
+    },
+    "pfx": {
+      "icon": "🛑",
+      "risk": "c",
+      "label": "🛑 PFX"
+    },
+    "cer": {
+      "icon": "🛑",
+      "risk": "c",
+      "label": "🛑 CER"
+    },
+    "crt": {
+      "icon": "🛑",
+      "risk": "c",
+      "label": "🛑 CRT"
+    },
+    "der": {
+      "icon": "🛑",
+      "risk": "c",
+      "label": "🛑 DER"
+    },
+    "pub": {
+      "icon": "📛",
+      "risk": "c",
+      "label": "📛 PUB"
+    },
+    "sig": {
+      "icon": "🛑",
+      "risk": "c",
+      "label": "🛑 SIG"
+    },
+    "snk": {
+      "icon": "📛",
+      "risk": "c",
+      "label": "📛 SNK"
+    },
+    "lic": {
+      "icon": "🚫",
+      "risk": "c",
+      "label": "🚫 LIC"
+    },
+    "license": {
+      "icon": "🚫",
+      "risk": "c",
+      "label": "🚫 LICENSE"
+    },
+    "eula": {
+      "icon": "🚫",
+      "risk": "c",
+      "label": "🚫 EULA"
+    },
+    "nfo": {
+      "icon": "🚫",
+      "risk": "c",
+      "label": "🚫 NFO"
+    },
+    "slm": {
+      "icon": "📛",
+      "risk": "c",
+      "label": "📛 SLM"
+    },
+    "vlk": {
+      "icon": "📛",
+      "risk": "c",
+      "label": "📛 VLK"
+    },
+    "pdb": {
+      "icon": "🛑",
+      "risk": "m",
+      "label": "🛑 PDB"
+    },
+    "map": {
+      "icon": "📜",
+      "risk": "l",
+      "label": "📜 MAP"
+    },
+    "d.ts": {
+      "icon": "📘",
+      "risk": "m",
+      "label": "📘 D.TS"
+    },
+    "version": {
+      "icon": "📄",
+      "risk": "l",
+      "label": "📄 VERSION"
+    }
+  },
+  "specialNames": [
+    "password",
+    "secret",
+    ".env",
+    "credentials",
+    "token"
+  ],
+  "textExtensions": [
+    "kt",
+    "kts",
+    "xml",
+    "toml",
+    "properties",
+    "json",
+    "md",
+    "sql",
+    "ps1",
+    "bat",
+    "cmd",
+    "js",
+    "html",
+    "css",
+    "txt",
+    "log",
+    "java",
+    "gradle",
+    "gitignore",
+    "sh",
+    "yaml",
+    "yml",
+    "csv",
+    "env",
+    "svg",
+    "ini",
+    "cfg",
+    "rs",
+    "go",
+    "py",
+    "rb",
+    "php",
+    "c",
+    "cpp",
+    "h",
+    "swift",
+    "ts",
+    "tsx",
+    "jsx",
+    "vue",
+    "svelte",
+    "dart",
+    "lua",
+    "r",
+    "scala",
+    "groovy",
+    "dockerfile",
+    "makefile",
+    "cmake",
+    "pro",
+    "pem",
+    "key",
+    "cjs",
+    "mjs",
+    "cts",
+    "mts",
+    "webmanifest",
+    "scss",
+    "sass",
+    "less",
+    "styl",
+    "graphql",
+    "gql",
+    "prisma",
+    "rst",
+    "adoc",
+    "tex",
+    "cs",
+    "csproj",
+    "sln",
+    "slnx",
+    "props",
+    "targets",
+    "fs",
+    "fsproj",
+    "vb",
+    "vbproj",
+    "xaml",
+    "resx",
+    "il",
+    "asm",
+    "psd1",
+    "psm1",
+    "fsx",
+    "s",
+    "cc",
+    "cxx",
+    "hpp",
+    "hh",
+    "pyi",
+    "pl",
+    "pm",
+    "clj",
+    "astro",
+    "htm",
+    "jl",
+    "hs",
+    "ex",
+    "exs",
+    "erl",
+    "bash",
+    "zsh",
+    "fish",
+    "proto",
+    "jsonc",
+    "json5",
+    "conf",
+    "tsv",
+    "markdown",
+    "mdx",
+    "tf",
+    "tfvars",
+    "hcl",
+    "lock",
+    "sum",
+    "gitattributes",
+    "gitmodules",
+    "editorconfig",
+    "map",
+    "d.ts",
+    "version"
+  ]
+}

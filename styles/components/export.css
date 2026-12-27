@@ -1,0 +1,77 @@
+/* ═══════════════════════════════════════════════════════
+   OSTP DevTool — Export View (v1.3.0)
+   styles/components/export.css
+   @echoShift · QUANTUM.qnu
+═══════════════════════════════════════════════════════ */
+
+.v-export-wrap { padding: var(--sp-md); }
+
+.exp-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+  justify-content: space-between;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--r-md);
+  padding: 10px 12px;
+  margin-bottom: 10px;
+}
+
+.exp-stats {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--ostp-primary);
+  letter-spacing: 0.5px;
+}
+
+.exp-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-items: center;
+}
+
+.exp-list {
+  max-height: 260px;
+  overflow-y: auto;
+  border: 1px solid var(--border);
+  border-radius: var(--r-md);
+  background: rgba(0, 0, 0, 0.2);
+  padding: 6px;
+}
+
+.exp-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 4px 8px;
+  border-radius: var(--r-sm);
+  cursor: pointer;
+  font-family: var(--font-mono);
+  font-size: 11px;
+}
+
+.exp-row:hover { background: rgba(255, 255, 255, 0.04); }
+
+.exp-row input[type="checkbox"] {
+  accent-color: var(--ostp-primary);
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.exp-path {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  color: var(--text);
+}
+
+.exp-meta {
+  flex-shrink: 0;
+  color: var(--text-muted);
+  font-size: 10px;
+}

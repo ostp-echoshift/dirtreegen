@@ -1,0 +1,10 @@
+*.bak
+*.bak2
+reader-block-actual.txt
+diag.html
+allow pasting.txt
+node_modules/
+.DS_Store
+Thumbs.db
+DirMainRootFix.cj.js
+DirMainRuut.cjs

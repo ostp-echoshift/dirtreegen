@@ -84,6 +84,10 @@ function classifyFile(name) {
 }
 
 export function isText(name) {
+  // Fallback .NET al inicio de isText()
+  const __DOTNET_EXTS = ['cs','csproj','sln','slnx','props','targets','xaml','resx','il','asm','fs','fsproj','fsx','vb','vbproj'];
+  { const __x = (name || '').split('.').pop().toLowerCase(); if (__DOTNET_EXTS.includes(__x)) return true; }
+
   // DirMainRoot.cjs: excluir imágenes/audio/video/archivos
   const __NON_TEXT = ["png","jpg","jpeg","gif","webp","bmp","ico","tif","tiff","avif","heic","psd","ai","eps","svg","pdf","mp3","wav","ogg","mp4","webm","mov","avi","zip","rar","7z","tar","gz","ttf","otf","woff","woff2"];
   const __e = (name || '').split('.').pop().toLowerCase();

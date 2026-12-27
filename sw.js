@@ -1,5 +1,5 @@
 /* ═══════════════════════════════════════════════════════
-   OSTP DevTool — Service Worker (v1.2.0: offline completo)
+   OSTP DevTool — Service Worker (v3.5.9.1: offline completo)
    sw.js
    @echoShift · QUANTUM.qnu
 
